@@ -123,3 +123,4 @@ A personal website showcasing my projects, skills, and experience.
   <img src="./badges/open.png" alt="Open" width="110" height="110" />
 </p>
 
+![Profile Views](https://komarev.com/ghpvc/?username=MeghPatel-007&color=blue)
