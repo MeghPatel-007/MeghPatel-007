@@ -20,7 +20,7 @@ A coder building web and Python projects. I enjoy creating interactive interface
 A personal website showcasing my projects, skills, and experience.
 
 <p align="center">
-  <a href="https://megh-patel-portfolio.vercel.app/" target="_blank">
+  <a href="https://megh.is-a.dev" target="_blank">
     <img src="https://github.com/user-attachments/assets/ad1e7789-1821-4460-9431-c03e8c9a5245" width="75%" alt="Portfolio Preview" />
     <br />
     <sub>👉 Click here to visit my live portfolio</sub>
